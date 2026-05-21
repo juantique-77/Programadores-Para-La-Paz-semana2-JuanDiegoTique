@@ -1,0 +1,10 @@
+1. cd downloads
+2. mkdir Semana2
+3. cd Semana2
+4. type nul > preguntas-semana2.txt
+   type nul > comando-terminal1.txt
+   type nul > reflexión-semana2.txt
+5. git status
+6. git add .
+7. git commit -m "Actividad Semana2"
+8. git push
